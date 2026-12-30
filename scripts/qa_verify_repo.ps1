@@ -145,7 +145,7 @@ if ($SkipMqlCompile) {
 
 Write-Host "`n=== QA Summary ===" -ForegroundColor Cyan
 if ($failures.Count -eq 0) {
-    Write-Host "[PASS] ALL QA GATES PASSED — Repository is ready to publish!" -ForegroundColor Green
+    Write-Host "[PASS] ALL QA GATES PASSED - Repository is ready to publish!" -ForegroundColor Green
     exit 0
 } else {
     Write-Host "[FAIL] $($failures.Count) QA failure(s):" -ForegroundColor Red
