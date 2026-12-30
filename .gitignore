@@ -1,0 +1,19 @@
+# MT5 build & Strategy Tester artifacts
+*.ex5
+*.log
+*.htm
+*.html
+*.xml
+*.png
+*.gif
+!assets/*.png
+!assets/*.gif
+tester_smoke.ini
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/

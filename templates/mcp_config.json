@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "metaeditor5": {
+      "command": "node",
+      "args": [
+        "C:\\Tools\\metaeditor5-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "MT5_PATH": "C:\\MT5-Dev\\terminal64.exe",
+        "METAEDITOR_PATH": "C:\\MT5-Dev\\MetaEditor64.exe"
+      }
+    },
+    "mcp-metatrader5-server": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/Qoyyuum/mcp-metatrader5-server",
+        "mt5mcp"
+      ],
+      "env": {
+        "MT5_PATH": "C:\\MT5-Dev\\terminal64.exe"
+      }
+    }
+  }
+}
